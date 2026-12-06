@@ -1,0 +1,82 @@
+"""Word-by-word captions (ASS) and the final mix."""
+from __future__ import annotations
+
+import random
+import subprocess
+from pathlib import Path
+
+
+def _ts(t: float) -> str:
+    t = max(0.0, t)
+    h, rem = divmod(t, 3600)
+    m, s = divmod(rem, 60)
+    return f"{int(h)}:{int(m):02d}:{s:05.2f}"
+
+
+def _clean(w: str) -> str:
+    return w.replace("{", "").replace("}", "").replace("\\", "").strip()
+
+
+def write_captions(segments: list[dict], cfg: dict, path: Path) -> Path:
+    c, v = cfg["captions"], cfg["video"]
+    header = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {v['width']}
+PlayResY: {v['height']}
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,{c['font']},{c['size']},{c['text_color']},&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,{c['outline']},3,2,70,70,{c['position_from_bottom']},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    lines = []
+    n = max(1, int(c["words_per_chunk"]))
+    for seg in segments:
+        words = [w for w in seg["words"] if _clean(w["word"])]
+        for i in range(0, len(words), n):
+            chunk = words[i : i + n]
+            chunk_end = chunk[-1]["end"]
+            for j, w in enumerate(chunk):
+                start = w["start"]
+                end = chunk[j + 1]["start"] if j + 1 < len(chunk) else chunk_end + 0.08
+                parts = []
+                for k, x in enumerate(chunk):
+                    txt = _clean(x["word"])
+                    if c.get("uppercase", True):
+                        txt = txt.upper()
+                    if k == j:
+                        parts.append(f"{{\\c{c['highlight_color']}}}{txt}{{\\c{c['text_color']}}}")
+                    else:
+                        parts.append(txt)
+                pop = "{\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}" if j == 0 else ""
+                lines.append(f"Dialogue: 0,{_ts(start)},{_ts(end)},Cap,,0,0,0,,{pop}{' '.join(parts)}")
+    path.write_text(header + "\n".join(lines) + "\n", encoding="utf-8")
+    return path
+
+
+def final_mix(visuals: Path, voice: Path, captions: Path, out: Path, cfg: dict) -> Path:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    music_cfg = cfg.get("music", {})
+    tracks = sorted(Path(music_cfg.get("folder", "music")).glob("*.mp3")) if music_cfg.get("enabled") else []
+    sub = str(captions.resolve()).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(visuals), "-i", str(voice)]
+    if tracks:
+        cmd += ["-stream_loop", "-1", "-i", str(random.choice(tracks))]
+        afilter = (f"[2:a]volume={music_cfg.get('volume_db', -22)}dB[m];"
+                   f"[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,"
+                   f"loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    else:
+        afilter = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+    cmd += [
+        "-filter_complex", f"[0:v]ass='{sub}'[v];{afilter}",
+        "-map", "[v]", "-map", "[a]",
+        "-c:v", "libx264", "-preset", "medium", "-crf", str(cfg["video"]["crf"]), "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+        "-shortest", "-movflags", "+faststart", str(out),
+    ]
+    subprocess.run(cmd, check=True)
+    return out

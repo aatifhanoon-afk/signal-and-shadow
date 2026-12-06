@@ -1,0 +1,5 @@
+# Optional topic queue. One topic per line; the bot uses the top one and deletes it.
+# Leave empty and the AI picks fresh topics by itself.
+# Examples:
+# Why Venus spins backwards
+# The hidden reason pilots wear sunglasses

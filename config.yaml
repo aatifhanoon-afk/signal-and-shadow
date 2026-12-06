@@ -1,0 +1,112 @@
+# ============================================================
+#  Signal & Shadow - bot settings
+#  Edit, commit, and the next run uses the new settings.
+#  NEVER put API keys in this file (it is public). Keys live in GitHub secrets.
+# ============================================================
+
+channel:
+  name: "Signal & Shadow"
+  niche: >
+    The future arriving early: the biggest weekly moves in AI (OpenAI, Anthropic, Google
+    DeepMind and others), breakthrough technology, science that sounds like sci-fi
+    (de-extinction like the woolly mammoth, space, biotech, robots, brain tech), and
+    original sci-fi micro-stories.
+  audience: "curious teenagers and adults who love tech, science and sci-fi"
+  language: "English"
+  # The channel's personality. Every real-news video has two parts:
+  #   SIGNAL = what just happened.  SHADOW = what it really means / what people miss.
+  style: >
+    Calm, cinematic and slightly mysterious, like a late-night radio host decoding
+    transmissions from the future. Clear and simple, never hype-y or clickbait.
+    First the signal (what happened), then the shadow (what it means and what most
+    people will miss). Explain tech words in plain language. No fake drama.
+  # Spoken at the end of every video. Write "and", not "&" (the voice reads it out loud).
+  cta: "Follow Signal and Shadow for tomorrow's signal."
+  avoid: >
+    politics, elections, religion, war, gore, violence, tragedies and deaths, medical or
+    money advice, crypto prices, stock tips, celebrity gossip, rumours and unconfirmed leaks
+
+content:
+  # What kind of video to make each day, Monday to Sunday (UTC).
+  #   news    = real AI / tech story from this week's feeds
+  #   science = real science story (de-extinction, space, biotech...) from science feeds
+  #   story   = original sci-fi micro-story (fiction)
+  #   explainer = evergreen "how does this work / strange fact" video
+  schedule: [news, science, story, news, science, news, story]
+  max_story_age_days: 5      # only use stories published in the last N days
+  fallback: "story"          # used when no good fresh story is found
+
+# Free RSS feeds the bot reads. Dead feeds are skipped automatically.
+# Add or remove any feed URL you like.
+feeds:
+  news:
+    - "https://openai.com/news/rss.xml"
+    - "https://deepmind.google/blog/rss.xml"
+    - "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"  # unofficial Anthropic feed
+    - "https://techcrunch.com/category/artificial-intelligence/feed/"
+    - "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    - "https://www.technologyreview.com/feed/"
+  science:
+    - "https://www.sciencedaily.com/rss/top/science.xml"
+    - "https://www.sciencedaily.com/rss/top/technology.xml"
+    - "https://www.newscientist.com/feed/home/"
+    - "https://phys.org/rss-feed/"
+    - "https://www.nasa.gov/news-release/feed/"
+
+stock:
+  # Where stock clips come from, tried in order. Pexels only works if you already
+  # have a Pexels key (Pexels paused new keys); otherwise it's skipped.
+  providers: ["pixabay", "pexels"]
+
+video:
+  words_min: 110          # ~40 seconds of speech
+  words_max: 150          # ~58 seconds of speech
+  width: 1080
+  height: 1920
+  fps: 30
+  max_shot_seconds: 4.0   # cut to a new stock clip at least this often
+  crf: 21                 # quality (lower = better/larger). 18-24 is sensible.
+
+voice:
+  # Free Microsoft Edge voices. List them with:  edge-tts --list-voices
+  # Deep/cinematic: en-US-ChristopherNeural, en-US-GuyNeural, en-GB-RyanNeural
+  # Warm/natural:   en-US-AndrewNeural, en-US-BrianNeural, en-US-AriaNeural
+  name: "en-US-ChristopherNeural"
+  rate: "+6%"
+
+captions:
+  font: "DejaVu Sans"
+  size: 88
+  words_per_chunk: 3
+  uppercase: true
+  position_from_bottom: 620   # pixels from the bottom edge
+  # ASS colours are &H00BBGGRR (blue-green-red)
+  text_color: "&H00FFFFFF"        # white
+  highlight_color: "&H00FFE100"   # electric cyan (matches the logo)
+  outline: 7
+
+music:
+  # Optional: put royalty-free .mp3 files in ./music and set enabled: true
+  enabled: false
+  folder: "music"
+  volume_db: -22
+
+llm:
+  # Tried in order. If one fails or hits its free limit, the next is used.
+  providers: ["gemini", "groq", "openai_compat"]
+  gemini_model: "gemini-flash-latest"
+  # Model names change often. If a run fails with "model not found", check
+  # console.groq.com/docs/models and aistudio.google.com for current names.
+  groq_model: "openai/gpt-oss-120b"
+  fact_check: true
+  max_attempts: 3
+
+publish:
+  # telegram = send the finished video to your phone (recommended)
+  # youtube  = upload via the YouTube API (locked to PRIVATE unless Google audits your app)
+  # both / none
+  mode: "telegram"
+  youtube_privacy: "private"     # private | unlisted | public
+  youtube_category_id: "28"      # 28 = Science & Technology
+  made_for_kids: false
+  default_hashtags: ["#shorts", "#signalandshadow"]
