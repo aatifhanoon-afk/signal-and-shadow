@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "date": "2026-12-06_0727",
+  "title": "The Audio Filter Test: A Sci-Fi Story",
+  "topic": "AI audio filter",
+  "kind": "story",
+  "link": null,
+  "seconds": 50.1,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:219686",
+   "pb:136781",
+   "pb:6398",
+   "pb:36510",
+   "pb:50458",
+   "pb:202762",
+   "pb:339567",
+   "pb:7795",
+   "pb:3180",
+   "pb:1110",
+   "pb:279624",
+   "pb:5369",
+   "pb:367164",
+   "pb:7267",
+   "pb:8249",
+   "pb:201",
+   "pb:47895",
+   "pb:372730",
+   "pb:188666"
+  ],
+  "shots": {
+   "video": 19,
+   "photo": 0,
+   "gradient": 0
+  }
+ }
+]
