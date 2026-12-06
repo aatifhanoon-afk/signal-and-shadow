@@ -106,6 +106,14 @@ the bot's second message → publish (or schedule it).
 
 ---
 
+## Make it yours: the settings window (Windows)
+
+Double-click **`Open Settings.bat`** (or run `python settings_app.py`). Tabs:
+**Topics** (your idea queue), **Schedule** (video type per weekday + daily times in Sri Lanka time),
+**Voice** (pick a voice, speed, play a preview), **Niche** (topic, tone, things to avoid, ending line).
+Click **Save + upload to GitHub**, then **Make a video now** if you want one straight away.
+Needs Python with PyYAML (`pip install pyyaml`); previews install `edge-tts` the first time.
+
 ## Make it yours: `config.yaml`
 
 - **`channel.niche`, `style`, `avoid`, `cta`**: what the channel is about and how it sounds.
