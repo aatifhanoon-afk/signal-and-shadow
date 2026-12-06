@@ -33,5 +33,38 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-06_0736",
+  "title": "The Radio That Hears Tomorrow: A Sci-Fi Story",
+  "topic": "pre-echo radio transmission",
+  "kind": "story",
+  "link": null,
+  "seconds": 48.7,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:173336",
+   "pb:38944",
+   "pb:231918",
+   "pb:324351",
+   "pb:14900",
+   "pb:171185",
+   "pb:201676",
+   "pb:112468",
+   "pb:115113",
+   "pb:3742",
+   "pb:130274",
+   "pb:124358",
+   "pb:34091",
+   "pb:133318",
+   "pb:10089",
+   "pb:170137",
+   "pb:99607"
+  ],
+  "shots": {
+   "video": 17,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
