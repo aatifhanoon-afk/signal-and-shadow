@@ -26,12 +26,26 @@ async def _speak(text: str, voice: str, rate: str, mp3: Path) -> list[dict]:
     return words
 
 
-def _to_wav(src: Path, dst: Path, pad: float) -> None:
+LEAD_IN = 0.04   # keep a hair of silence before the first word
+TAIL = 0.12      # and after the last word, so endings don't sound clipped
+
+
+def _to_wav(src: Path, dst: Path, pad: float, words: list[dict]) -> list[dict]:
+    """Convert to wav, cutting edge-tts's own silence at both ends (about 0.5 s each)
+    so the pause between sentences is exactly `pad`. Returns shifted word timings."""
+    af = []
+    shift = 0.0
+    if words:
+        shift = max(0.0, words[0]["start"] - LEAD_IN)
+        end = words[-1]["end"] + TAIL
+        af.append(f"atrim=start={shift:.3f}:end={end:.3f},asetpts=PTS-STARTPTS")
+    af.append(f"apad=pad_dur={pad}")
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src),
-         "-af", f"apad=pad_dur={pad}", "-ar", "44100", "-ac", "1", str(dst)],
+         "-af", ",".join(af), "-ar", "44100", "-ac", "1", str(dst)],
         check=True,
     )
+    return [{**w, "start": w["start"] - shift, "end": w["end"] - shift} for w in words]
 
 
 def synthesize(segments: list[dict], cfg: dict, work: Path, dry_run: bool = False) -> tuple[Path, list[dict]]:
@@ -41,7 +55,7 @@ def synthesize(segments: list[dict], cfg: dict, work: Path, dry_run: bool = Fals
     wavs, t = [], 0.0
     for i, seg in enumerate(segments):
         mp3, wav = work / f"v{i:02d}.mp3", work / f"v{i:02d}.wav"
-        pad = 0.12  # tiny breath between sentences
+        pad = 0.28  # natural breath between sentences
         if dry_run:
             words = _fake_speech(seg["text"], wav, pad)
         else:
@@ -52,7 +66,7 @@ def synthesize(segments: list[dict], cfg: dict, work: Path, dry_run: bool = Fals
                 except Exception as e:  # noqa: BLE001
                     if attempt == 2:
                         raise RuntimeError(f"edge-tts failed: {e}") from e
-            _to_wav(mp3, wav, pad)
+            words = _to_wav(mp3, wav, pad, words)
         dur = probe_duration(wav)
         seg["start"], seg["end"] = t, t + dur
         seg["words"] = [{"word": w["word"], "start": t + w["start"], "end": t + w["end"]} for w in words]

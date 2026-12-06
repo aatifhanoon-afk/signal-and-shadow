@@ -2,8 +2,24 @@
 from __future__ import annotations
 
 import random
+import re
 import subprocess
 from pathlib import Path
+
+TARGET_LUFS = -14.0   # YouTube's playback loudness
+PEAK_LIMIT = 0.79     # about -2 dBFS (AAC encoding adds a little)
+
+
+def _voice_gain_db(voice: Path) -> float:
+    """Measure the voice's integrated loudness once, return the steady gain to reach the target.
+    (Single-pass loudnorm keeps changing the gain, which pumps up hiss in the pauses.)"""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(voice),
+                        "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    found = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    if not found:
+        return 0.0
+    return max(-20.0, min(20.0, TARGET_LUFS - float(found[-1])))
 
 
 def _ts(t: float) -> str:
@@ -64,13 +80,15 @@ def final_mix(visuals: Path, voice: Path, captions: Path, out: Path, cfg: dict) 
     tracks = sorted(Path(music_cfg.get("folder", "music")).glob("*.mp3")) if music_cfg.get("enabled") else []
     sub = str(captions.resolve()).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(visuals), "-i", str(voice)]
+    gain = _voice_gain_db(voice)
+    level = f"volume={gain:.2f}dB,alimiter=limit={PEAK_LIMIT}:attack=5:release=50:level=false"
     if tracks:
         cmd += ["-stream_loop", "-1", "-i", str(random.choice(tracks))]
-        afilter = (f"[2:a]volume={music_cfg.get('volume_db', -22)}dB[m];"
-                   f"[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,"
-                   f"loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        afilter = (f"[1:a]{level}[vo];"
+                   f"[2:a]volume={music_cfg.get('volume_db', -22)}dB[m];"
+                   f"[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
     else:
-        afilter = "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        afilter = f"[1:a]{level}[a]"
     cmd += [
         "-filter_complex", f"[0:v]ass='{sub}'[v];{afilter}",
         "-map", "[v]", "-map", "[a]",
