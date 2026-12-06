@@ -66,5 +66,39 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-06_0746",
+  "title": "The AI footage from 1952: A sci-fi story",
+  "topic": "AI video restoration anomaly",
+  "kind": "story",
+  "link": null,
+  "seconds": 46.5,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:265400",
+   "pb:312094",
+   "pb:190002",
+   "pb:5539",
+   "pb:172686",
+   "pb:65390",
+   "pb:137702",
+   "pb:18711",
+   "pb:3168",
+   "pb:83866",
+   "pb:88883",
+   "pb:14214",
+   "pb:232538",
+   "pb:385671",
+   "pb:8252",
+   "pb:377601",
+   "pb:14815",
+   "pb:67358"
+  ],
+  "shots": {
+   "video": 18,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
