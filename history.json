@@ -100,5 +100,42 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-08_1414",
+  "title": "How Enceladus’s Frozen Particles Could Reveal Alien Life",
+  "topic": "Enceladus Ice Grain Life Shortcut",
+  "kind": "science",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+  "seconds": 61.9,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:188510",
+   "pb:188511",
+   "pb:110850",
+   "pb:110298",
+   "pb:20072",
+   "pb:244334",
+   "pb:3",
+   "pb:174072",
+   "pb:82659",
+   "pb:345020",
+   "pb:21",
+   "pb:132781",
+   "pb:32617",
+   "pb:326482",
+   "pb:35453",
+   "pb:234416",
+   "pb:262187",
+   "pb:39217",
+   "pb:197489",
+   "pb:192281",
+   "pb:384373"
+  ],
+  "shots": {
+   "video": 21,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
