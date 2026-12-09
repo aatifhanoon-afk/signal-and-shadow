@@ -137,5 +137,34 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-09_1627",
+  "title": "A secret quantum garden on the Moon, whispered by a lost satellite",
+  "topic": "Quantum Moon Garden",
+  "kind": "story",
+  "link": null,
+  "seconds": 37.6,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:37713",
+   "pb:197931",
+   "pb:148098",
+   "pb:166273",
+   "pb:129291",
+   "pb:331030",
+   "pb:3188",
+   "pb:179333",
+   "pb:1992",
+   "pb:385674",
+   "pb:383134",
+   "pb:364334",
+   "pb:364142"
+  ],
+  "shots": {
+   "video": 13,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
