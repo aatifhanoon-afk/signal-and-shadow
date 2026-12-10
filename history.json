@@ -166,5 +166,36 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-10_1759",
+  "title": "AI uncovers the cell’s hidden wiring with AlphaFold Kinome",
+  "topic": "AlphaFold Kinome mapping",
+  "kind": "news",
+  "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "seconds": 50.5,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:40781",
+   "pb:48958",
+   "pb:27020",
+   "pb:90300",
+   "pb:22423",
+   "pb:3741",
+   "pb:142783",
+   "pb:173102",
+   "pb:4788",
+   "pb:129373",
+   "pb:129372",
+   "pb:187964",
+   "pb:259793",
+   "pb:896",
+   "pb:120909"
+  ],
+  "shots": {
+   "video": 15,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
