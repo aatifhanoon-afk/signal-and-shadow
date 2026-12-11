@@ -197,5 +197,38 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-11_1922",
+  "title": "Scientists Just Transferred a Human's Perfect Memory into Mice",
+  "topic": "Genetics of human memory",
+  "kind": "science",
+  "link": "https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "seconds": 51.9,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:143379",
+   "pb:135877",
+   "pb:207982",
+   "pb:218956",
+   "pb:166062",
+   "pb:275593",
+   "pb:8989",
+   "pb:5451",
+   "pb:192302",
+   "pb:30222",
+   "pb:4363",
+   "pb:57691",
+   "pb:144584",
+   "pb:208682",
+   "pb:52184",
+   "pb:102327",
+   "pb:181366"
+  ],
+  "shots": {
+   "video": 17,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
