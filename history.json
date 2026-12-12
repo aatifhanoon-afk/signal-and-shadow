@@ -230,5 +230,38 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-12_1759",
+  "title": "When AI Learns to Watch in Real Time",
+  "topic": "GPT-6.3 Astra native video perception",
+  "kind": "news",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "seconds": 46.9,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:251587",
+   "pb:9038",
+   "pb:25695",
+   "pb:108813",
+   "pb:1349",
+   "pb:104631",
+   "pb:16453",
+   "pb:3149",
+   "pb:181093",
+   "pb:74970",
+   "pb:7371",
+   "pb:283687",
+   "pb:105764",
+   "pb:201968",
+   "pb:42998",
+   "pb:7374",
+   "pb:12910"
+  ],
+  "shots": {
+   "video": 17,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
