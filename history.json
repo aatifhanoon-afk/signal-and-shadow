@@ -263,5 +263,38 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-14_1859",
+  "title": "Doctors earning $500 an hour to train AI clones: what it means",
+  "topic": "AI doctor clones",
+  "kind": "news",
+  "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+  "seconds": 53.8,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:143376",
+   "pb:133898",
+   "pb:6840",
+   "pb:143999",
+   "pb:49808",
+   "pb:142542",
+   "pb:144000",
+   "pb:49815",
+   "pb:49809",
+   "pb:26732",
+   "pb:144040",
+   "pb:143986",
+   "pb:49812",
+   "pb:49814",
+   "pb:130591",
+   "pb:49816",
+   "pb:49811"
+  ],
+  "shots": {
+   "video": 17,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
