@@ -296,5 +296,39 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-15_2256",
+  "title": "How Physicists Are Making Objects Vanish Without Cloaks",
+  "topic": "Invisibility fields",
+  "kind": "science",
+  "link": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "seconds": 55.0,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:58142",
+   "pb:22070",
+   "pb:11051",
+   "pb:16459",
+   "pb:202749",
+   "pb:249475",
+   "pb:37144",
+   "pb:246391",
+   "pb:11168",
+   "pb:14244",
+   "pb:59483",
+   "pb:16685",
+   "pb:240330",
+   "pb:276646",
+   "pb:17285",
+   "pb:205923",
+   "pb:282086",
+   "pb:359930"
+  ],
+  "shots": {
+   "video": 18,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
