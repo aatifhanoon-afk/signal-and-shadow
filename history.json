@@ -330,5 +330,36 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-16_1413",
+  "title": "A Moon forest sprouts from a dead satellite signal",
+  "topic": "Moon forest signal",
+  "kind": "story",
+  "link": null,
+  "seconds": 41.5,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:171106",
+   "pb:185821",
+   "pb:149767",
+   "pb:226933",
+   "pb:40353",
+   "pb:117804",
+   "pb:189046",
+   "pb:306060",
+   "pb:50331",
+   "pb:26148",
+   "pb:178049",
+   "pb:153560",
+   "pb:88660",
+   "pb:26971",
+   "pb:139029"
+  ],
+  "shots": {
+   "video": 15,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
