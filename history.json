@@ -361,5 +361,39 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-17_0940",
+  "title": "Google's Titanium AI reveals hidden bugs – a new edge in cyber defense",
+  "topic": "Titanium AI cybersecurity model",
+  "kind": "news",
+  "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "seconds": 58.7,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:47216",
+   "pb:316712",
+   "pb:159998",
+   "pb:121697",
+   "pb:68960",
+   "pb:161739",
+   "pb:7529",
+   "pb:51927",
+   "pb:31772",
+   "pb:201293",
+   "pb:5364",
+   "pb:201625",
+   "pb:2176",
+   "pb:34671",
+   "pb:11721",
+   "pb:89822",
+   "pb:46950",
+   "pb:46637"
+  ],
+  "shots": {
+   "video": 18,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
