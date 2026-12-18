@@ -395,5 +395,36 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-18_0927",
+  "title": "Did We Just Find the First Moons Beyond Our Solar System?",
+  "topic": "Discovery of Exomoons",
+  "kind": "science",
+  "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+  "seconds": 46.8,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:137084",
+   "pb:179777",
+   "pb:14",
+   "pb:6044",
+   "pb:216463",
+   "pb:7350",
+   "pb:199558",
+   "pb:175988",
+   "pb:131037",
+   "pb:348904",
+   "pb:283533",
+   "pb:111539",
+   "pb:15497",
+   "pb:141810",
+   "pb:22555"
+  ],
+  "shots": {
+   "video": 15,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
