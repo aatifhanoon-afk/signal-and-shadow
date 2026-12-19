@@ -426,5 +426,39 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-19_0904",
+  "title": "When AI invents science faster than we can test it",
+  "topic": "AI Biology Conjectures",
+  "kind": "news",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "seconds": 53.7,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:262188",
+   "pb:143567",
+   "pb:27019",
+   "pb:33578",
+   "pb:23134",
+   "pb:37422",
+   "pb:6102",
+   "pb:6973",
+   "pb:35461",
+   "pb:75649",
+   "pb:147384",
+   "pb:21617",
+   "pb:31522",
+   "pb:13495",
+   "pb:91633",
+   "pb:113367",
+   "pb:85064",
+   "pb:206173"
+  ],
+  "shots": {
+   "video": 18,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
