@@ -460,5 +460,39 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-20_0915",
+  "title": "The Probe That Photographed Its Own Past: A Sci-Fi Story",
+  "topic": "The probe that photographed its own past",
+  "kind": "story",
+  "link": null,
+  "seconds": 51.9,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:62653",
+   "pb:24243",
+   "pb:42665",
+   "pb:131857",
+   "pb:16994",
+   "pb:204",
+   "pb:8",
+   "pb:234",
+   "pb:227",
+   "pb:200307",
+   "pb:37946",
+   "pb:535",
+   "pb:2118",
+   "pb:143452",
+   "pb:1418",
+   "pb:28531",
+   "pb:202877",
+   "pb:291398"
+  ],
+  "shots": {
+   "video": 18,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
