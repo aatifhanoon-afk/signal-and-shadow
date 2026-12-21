@@ -51,9 +51,12 @@ def send_telegram(video: Path, script: dict, cfg: dict) -> None:
             f"Video is {size_mb:.0f} MB (Telegram bots max 50 MB). Download it from the "
             f"GitHub Actions run 'Artifacts' section instead."})
     notes = script.get("fact_check_notes") or []
-    check = ("\n\n⚠️ Fact-check notes:\n- " + "\n- ".join(notes)) if notes else ""
     _tg("sendMessage", data={"chat_id": chat, "text":
-        f"TITLE (copy):\n{title}\n\nDESCRIPTION (copy):\n{desc}{check}"[:4000]})
+        f"TITLE (copy):\n{title}\n\nDESCRIPTION (copy):\n{desc}"[:4000]})
+    if notes:  # separate message, so it never gets pasted into the public description
+        _tg("sendMessage", data={"chat_id": chat, "text":
+            ("⚠️ PRIVATE - do not paste into YouTube. Fact-check notes:\n- "
+             + "\n- ".join(notes))[:4000]})
     print("[publish] sent to Telegram")
 
 

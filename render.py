@@ -49,7 +49,7 @@ Style: Cap,{c['font']},{c['size']},{c['text_color']},&H000000FF,&H00000000,&H800
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    lines = []
+    events = []  # [start, end, text]
     n = max(1, int(c["words_per_chunk"]))
     for seg in segments:
         words = [w for w in seg["words"] if _clean(w["word"])]
@@ -69,7 +69,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     else:
                         parts.append(txt)
                 pop = "{\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}" if j == 0 else ""
-                lines.append(f"Dialogue: 0,{_ts(start)},{_ts(end)},Cap,,0,0,0,,{pop}{' '.join(parts)}")
+                events.append([start, end, f"{pop}{' '.join(parts)}"])
+    # Never let two captions be on screen at once: end each one when the next begins.
+    for cur, nxt in zip(events, events[1:]):
+        cur[1] = max(cur[0], min(cur[1], nxt[0]))
+    lines = [f"Dialogue: 0,{_ts(s)},{_ts(e)},Cap,,0,0,0,,{t}" for s, e, t in events]
     path.write_text(header + "\n".join(lines) + "\n", encoding="utf-8")
     return path
 

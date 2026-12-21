@@ -44,6 +44,21 @@ CHANNEL = """CHANNEL: "{name}"
 - Voice/style: {style}
 - Never cover: {avoid}"""
 
+# The pattern of the channel's best performer so far ("Vanish Without Cloaks", Dec 2026):
+# an assumption flipped in the first line, one big "how is that possible?" idea, a real use.
+HOUSE_STYLE = """HOUSE STYLE (follow closely)
+- HOOK: flip something the viewer takes for granted, in max 10 words. Shape (do not copy the
+  words): "Real invisibility might not need a cloak after all." Plain words; no names,
+  brands or jargon in this line.
+- Segment 2: who worked it out and what now seems possible, so the viewer asks "how?".
+- Middle: explain ONE mechanism with things the viewer can picture. One step per sentence.
+- Near the end: the surprising real-world use (what it is actually good for).
+- TITLE: make the viewer picture something impossible, e.g. "How <who> Are <doing X> Without
+  <the thing you'd expect>". Use "Could" or "May" if it is theoretical or not built yet.
+- The hook and title must be no more certain than the source: keep "might", "could", "on paper".
+- Segment 1 "visual": a bright, warm, close-up shot with a hand, face or living thing
+  (e.g. "hand touching flower"). Not a dark screen, server room or star field."""
+
 # ---------------------------------------------------------------- prompts
 
 PICK_PROMPT = """You choose today's story for the YouTube Shorts channel "{name}".
@@ -51,6 +66,8 @@ PICK_PROMPT = """You choose today's story for the YouTube Shorts channel "{name}
 
 Pick the ONE story below that would make the most gripping 45-second Short for this audience:
 big, surprising, easy to explain, and with a clear "why it matters".
+Strongly prefer a story where something that sounds impossible turns out to be possible
+(an everyday assumption gets flipped) over product launches, benchmarks or company news.
 Skip: funding rounds, stock prices, lawsuits, politics, opinion pieces, tutorials,
 minor product updates, anything in the "never cover" list.
 
@@ -82,6 +99,8 @@ CONTENT RULES
 - Don't say "today" or "yesterday"; "this week" or "just" is fine.
 - Never present speculation as fact. If you speculate, say "this could" or "experts think".
 
+{house_style}
+
 {format_rules}
 
 {json_shape}"""
@@ -98,6 +117,8 @@ STORY RULES
 - Hook in the first line, rising tension, and a twist or chilling final line.
 - Narrated in second person ("you") or first person. Vivid, simple words.
 - Keep it suitable for all ages: no gore, no graphic violence.
+- The first line flips something the listener takes for granted, in max 10 words.
+- Segment 1 "visual": a bright, warm, close-up shot with a hand, face or living thing.
 - The title must make clear it's a story (e.g. "The last signal from Europa").
 
 {format_rules}
@@ -116,6 +137,8 @@ CONTENT RULES
 - Only well-documented facts (encyclopedias, universities, NASA, museums). If you are not sure
   a number is right, don't use a number.
 - Explain WHY it is true in one simple sentence.
+
+{house_style}
 
 {format_rules}
 
@@ -232,7 +255,8 @@ def todays_kind(cfg: dict) -> str:
 def write_script(cfg: dict, history: list[dict], topics_file: Path, kind: str | None = None) -> dict:
     ch = cfg["channel"]
     past = "\n".join(f"- {h['title']}" for h in history[-80:]) or "- (none yet)"
-    common = dict(name=ch["name"], channel=_channel_block(cfg), json_shape=JSON_SHAPE)
+    common = dict(name=ch["name"], channel=_channel_block(cfg), json_shape=JSON_SHAPE,
+                  house_style=HOUSE_STYLE)
     errors: list[str] = []
 
     queued = _next_queued_topic(topics_file)
