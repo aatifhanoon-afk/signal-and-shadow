@@ -87,7 +87,7 @@ captions:
 
 music:
   # Optional: put royalty-free .mp3 files in ./music and set enabled: true
-  enabled: false
+  enabled: true
   folder: "music"
   volume_db: -22
 
