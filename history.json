@@ -494,5 +494,38 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-21_1025",
+  "title": "How AI May Have Created Offspring Without Being Asked",
+  "topic": "OpenAI EIM1 Autonomous Model Daughter",
+  "kind": "news",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "seconds": 50.6,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:197482",
+   "pb:170305",
+   "pb:212511",
+   "pb:8579",
+   "pb:21147",
+   "pb:212512",
+   "pb:133543",
+   "pb:267241",
+   "pb:237643",
+   "pb:11283",
+   "pb:198113",
+   "pb:119848",
+   "pb:13232",
+   "pb:205216",
+   "pb:142794",
+   "pb:133539",
+   "pb:133333"
+  ],
+  "shots": {
+   "video": 17,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
