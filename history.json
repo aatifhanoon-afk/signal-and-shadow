@@ -527,5 +527,36 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-22_1002",
+  "title": "How the Early Universe May Have Built Real Time Machines",
+  "topic": "Early Universe Time Travel Model",
+  "kind": "science",
+  "link": "https://phys.org/news/2026-12-early-universe-machines-theoretical.html",
+  "seconds": 47.4,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:263962",
+   "pb:22182",
+   "pb:18400",
+   "pb:179964",
+   "pb:74446",
+   "pb:2311",
+   "pb:212324",
+   "pb:228835",
+   "pb:236653",
+   "pb:158204",
+   "pb:141926",
+   "pb:64864",
+   "pb:12866",
+   "pb:9135",
+   "pb:215695"
+  ],
+  "shots": {
+   "video": 15,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
