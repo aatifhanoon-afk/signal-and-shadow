@@ -558,5 +558,34 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-24_1010",
+  "title": "How AI Labs Are Operating Without Human Managers",
+  "topic": "Anthropic AI Agents",
+  "kind": "news",
+  "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "seconds": 42.7,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:152798",
+   "pb:45986",
+   "pb:200933",
+   "pb:4000",
+   "pb:746",
+   "pb:3174",
+   "pb:3160",
+   "pb:374755",
+   "pb:264756",
+   "pb:136256",
+   "pb:4733",
+   "pb:21936",
+   "pb:88225"
+  ],
+  "shots": {
+   "video": 13,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
