@@ -89,7 +89,10 @@ music:
   # Optional: put royalty-free .mp3 files in ./music and set enabled: true
   enabled: true
   folder: "music"
-  volume_db: -22
+  # Every track is levelled to this loudness, so soft and loud tracks sound the same.
+  # The voice is -14. -30 = clearly heard under the voice; -26 louder, -34 quieter.
+  target_lufs: -30
+  volume_db: -22          # only used if target_lufs is removed
 
 llm:
   # Tried in order. If one fails or hits its free limit, the next is used.
