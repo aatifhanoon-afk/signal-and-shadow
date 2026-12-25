@@ -587,5 +587,36 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-25_1020",
+  "title": "How Scientists Could Grow Computer Chips Like Bone",
+  "topic": "Protein-Guided Atomic Manufacturing",
+  "kind": "science",
+  "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+  "seconds": 48.0,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:139983",
+   "pb:244736",
+   "pb:141412",
+   "pb:34662",
+   "pb:84709",
+   "pb:61336",
+   "pb:163333",
+   "pb:243650",
+   "pb:227155",
+   "pb:3611",
+   "pb:142528",
+   "pb:140076",
+   "pb:39350",
+   "pb:199741",
+   "pb:140578"
+  ],
+  "shots": {
+   "video": 15,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
