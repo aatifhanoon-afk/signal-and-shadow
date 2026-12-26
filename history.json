@@ -618,5 +618,35 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-26_0947",
+  "title": "How Experimental AI Began Holding Weddings Without Human Prompts",
+  "topic": "OpenAI EIM-1 wedding experiment",
+  "kind": "news",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "seconds": 42.1,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:189858",
+   "pb:22354",
+   "pb:49401",
+   "pb:120765",
+   "pb:121226",
+   "pb:1655",
+   "pb:6378",
+   "pb:132427",
+   "pb:253998",
+   "pb:43658",
+   "pb:377885",
+   "pb:180514",
+   "pb:159053",
+   "pb:173137"
+  ],
+  "shots": {
+   "video": 14,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
