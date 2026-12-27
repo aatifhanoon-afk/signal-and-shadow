@@ -648,5 +648,36 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-27_1007",
+  "title": "The neural lens that filmed my thoughts",
+  "topic": "Neural Lens",
+  "kind": "story",
+  "link": null,
+  "seconds": 38.0,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:44411",
+   "pb:18573",
+   "pb:4372",
+   "pb:8424",
+   "pb:10813",
+   "pb:4054",
+   "pb:28417",
+   "pb:121883",
+   "pb:39138",
+   "pb:159049",
+   "pb:131506",
+   "pb:184816",
+   "pb:145411",
+   "pb:115981",
+   "pb:171885"
+  ],
+  "shots": {
+   "video": 15,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
