@@ -679,5 +679,38 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-28_1114",
+  "title": "How Tiny Tags Could Track Insects Across Continents",
+  "topic": "Insect Tracking",
+  "kind": "news",
+  "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+  "seconds": 56.6,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:177255",
+   "pb:129960",
+   "pb:118424",
+   "pb:32319",
+   "pb:33131",
+   "pb:9725",
+   "pb:214734",
+   "pb:5100",
+   "pb:280165",
+   "pb:30470",
+   "pb:215845",
+   "pb:31854",
+   "pb:133574",
+   "pb:164647",
+   "pb:308507",
+   "pb:140582",
+   "pb:191573"
+  ],
+  "shots": {
+   "video": 17,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
