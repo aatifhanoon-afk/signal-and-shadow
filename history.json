@@ -712,5 +712,37 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-29_1048",
+  "title": "How Scientists Built an Impossible Crystal Without Any Iron",
+  "topic": "nickel Prussian blue analog",
+  "kind": "science",
+  "link": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+  "seconds": 44.5,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:5095",
+   "pb:208305",
+   "pb:784",
+   "pb:8453",
+   "pb:8947",
+   "pb:212710",
+   "pb:2345",
+   "pb:18713",
+   "pb:107310",
+   "pb:5192",
+   "pb:174860",
+   "pb:37088",
+   "pb:236",
+   "pb:219972",
+   "pb:8449",
+   "pb:31851"
+  ],
+  "shots": {
+   "video": 16,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
