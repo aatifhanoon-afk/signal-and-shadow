@@ -744,5 +744,37 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-30_1037",
+  "title": "The whispering phone that mailed a grain of Mars",
+  "topic": "Mars Grain Phone",
+  "kind": "story",
+  "link": null,
+  "seconds": 41.3,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:65375",
+   "pb:215535",
+   "pb:14907",
+   "pb:2420",
+   "pb:200609",
+   "pb:236256",
+   "pb:31673",
+   "pb:160402",
+   "pb:121632",
+   "pb:198488",
+   "pb:15298",
+   "pb:142712",
+   "pb:113369",
+   "pb:310794",
+   "pb:83793",
+   "pb:89612"
+  ],
+  "shots": {
+   "video": 16,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
