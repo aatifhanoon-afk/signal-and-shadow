@@ -776,5 +776,37 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2026-12-31_1039",
+  "title": "How a Neural Implant Trainer Could Turn Thoughts into Speech",
+  "topic": "Neural Implant Trainer",
+  "kind": "news",
+  "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+  "seconds": 48.0,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:4018",
+   "pb:260163",
+   "pb:148197",
+   "pb:257739",
+   "pb:135162",
+   "pb:1087",
+   "pb:148201",
+   "pb:148196",
+   "pb:135025",
+   "pb:135157",
+   "pb:4210",
+   "pb:50109",
+   "pb:4015",
+   "pb:120848",
+   "pb:209409",
+   "pb:4014"
+  ],
+  "shots": {
+   "video": 16,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
