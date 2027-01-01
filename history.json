@@ -808,5 +808,37 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2027-01-01_1056",
+  "title": "How microbes may live just millimeters under Mars' salty surface",
+  "topic": "Mars Microbes",
+  "kind": "science",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+  "seconds": 48.4,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:186200",
+   "pb:216233",
+   "pb:216230",
+   "pb:88703",
+   "pb:88707",
+   "pb:43418",
+   "pb:34319",
+   "pb:31047",
+   "pb:99182",
+   "pb:20042",
+   "pb:122544",
+   "pb:101795",
+   "pb:101929",
+   "pb:81700",
+   "pb:347325",
+   "pb:89835"
+  ],
+  "shots": {
+   "video": 16,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
