@@ -840,5 +840,38 @@
    "photo": 0,
    "gradient": 0
   }
+ },
+ {
+  "date": "2027-01-02_1012",
+  "title": "How AI May Invent New Math Without Human Logic",
+  "topic": "Alien Mathematics from AI",
+  "kind": "news",
+  "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "seconds": 50.1,
+  "youtube_id": null,
+  "clip_ids": [
+   "pb:107927",
+   "pb:131501",
+   "pb:232050",
+   "pb:197734",
+   "pb:43559",
+   "pb:176527",
+   "pb:184058",
+   "pb:213814",
+   "pb:398141",
+   "pb:138112",
+   "pb:171182",
+   "pb:171361",
+   "pb:86866",
+   "pb:26070",
+   "pb:107920",
+   "pb:42586",
+   "pb:135988"
+  ],
+  "shots": {
+   "video": 17,
+   "photo": 0,
+   "gradient": 0
+  }
  }
 ]
